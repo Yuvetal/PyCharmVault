@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PyCharmVault/static/css/main.fab2587c.css",
+    "main.js": "/PyCharmVault/static/js/main.866b98b6.js",
+    "static/js/453.a3cbf168.chunk.js": "/PyCharmVault/static/js/453.a3cbf168.chunk.js",
+    "index.html": "/PyCharmVault/index.html",
+    "main.fab2587c.css.map": "/PyCharmVault/static/css/main.fab2587c.css.map",
+    "main.866b98b6.js.map": "/PyCharmVault/static/js/main.866b98b6.js.map",
+    "453.a3cbf168.chunk.js.map": "/PyCharmVault/static/js/453.a3cbf168.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fab2587c.css",
+    "static/js/main.866b98b6.js"
+  ]
+}
